@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Class Library/Masloohak.Infrastructure.csproj" />
+  <Project Path="../Masloohak.Core/Masloohak.Core.csproj" />
+  <Project Path="Masloohak.API.csproj" />
+</Solution>
